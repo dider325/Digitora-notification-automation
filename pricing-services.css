@@ -1,0 +1,71 @@
+/* Digitora AG — service-led pricing architecture */
+.pricing-service-index{padding-top:35px}
+.pricing-service-list{border-top:1px solid #343434;margin-top:42px}
+.pricing-service-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6%;align-items:center;padding:60px 0;border-bottom:1px solid #343434;min-height:360px}
+/* Alternate the laptop position so the service directory reads as an editorial sequence. */
+.pricing-service-row .pricing-service-copy{grid-column:1;grid-row:1}
+.pricing-service-row .pricing-service-visual{grid-column:2;grid-row:1}
+.pricing-service-row:nth-child(odd) .pricing-service-copy{grid-column:2}
+.pricing-service-row:nth-child(odd) .pricing-service-visual{grid-column:1}
+.pricing-service-copy{max-width:470px}
+.pricing-service-number{font:9px "DM Mono",monospace;letter-spacing:.13em;color:#858585;margin-bottom:25px}
+.pricing-service-copy h3{font-size:clamp(34px,4.5vw,62px);line-height:.94;letter-spacing:-.085em;font-weight:600;margin:0 0 20px;color:#eee}
+.pricing-service-copy p{font-size:12px;line-height:1.9;color:#929292;max-width:420px;margin:0 0 26px}
+.pricing-service-link{display:inline-flex;align-items:center;gap:18px;padding:13px 18px;border:1px solid rgba(255,255,255,.27);border-radius:999px;background:rgba(255,255,255,.045);color:#eee;font:9px "DM Mono",monospace;letter-spacing:.06em;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.pricing-service-link:hover{background:rgba(255,255,255,.11);border-color:#777;transform:translateY(-2px)}
+.pricing-service-link b{font-size:14px;font-weight:400}
+.pricing-service-visual{min-width:0;display:flex;align-items:center;justify-content:center;position:relative}
+.pricing-service-visual:before{content:"";position:absolute;width:76%;height:68%;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.075),transparent 70%);filter:blur(22px);pointer-events:none}
+.pricing-service-visual img{display:block;position:relative;width:100%;height:auto;max-height:380px;object-fit:contain;filter:drop-shadow(0 28px 35px rgba(0,0,0,.38))}
+.pricing-detail-hero{min-height:550px}
+.pricing-detail-hero .page-hero-main{padding:62px 0 48px}
+.pricing-detail-hero .hero-support{margin-top:34px}
+.pricing-detail-hero .page-hero-main{max-width:1120px}
+.pricing-detail-hero h1{max-width:1050px}
+.service-value-intro{padding-top:40px}
+.service-value-intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:10%;padding:55px 0 25px;align-items:start}
+.service-value-intro-grid h2{font-size:clamp(40px,6vw,76px);line-height:.91;letter-spacing:-.09em;margin:0 0 32px}
+.service-value-intro-grid h2 em{font-style:normal;color:#777}
+.service-inline-link{font:9px "DM Mono",monospace;color:#aaa;letter-spacing:.09em;border-bottom:1px solid #555;padding-bottom:7px}
+.service-value-intro-grid .lead{font-size:17px;line-height:1.75;color:#ddd;margin:0 0 20px}
+.service-value-intro-grid p:not(.lead){font-size:12px;line-height:1.9;color:#888;max-width:620px}
+.service-detail-image{display:block;width:100%;max-width:620px;margin:28px auto 0;object-fit:contain;max-height:340px;filter:drop-shadow(0 22px 30px rgba(0,0,0,.35))}
+.service-packages-section{padding-top:42px}
+.service-packages-section .stages-intro{padding:34px 0 30px}
+.service-packages-section .stages-intro h2{font-size:clamp(40px,6vw,76px)}
+.service-packages-section .price-category{padding:30px 0}
+.service-packages-section .price-cards article>strong{display:none}
+.service-packages-section .price-cards article{min-height:0}
+.service-fit-section{padding-top:45px}
+.service-fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 38px;border-top:1px solid #333;margin-top:32px}
+.service-fit-item{display:grid;grid-template-columns:38px 1fr;gap:18px;padding:26px 0;border-bottom:1px solid #333}
+.service-fit-item>span{font:9px "DM Mono",monospace;color:#666;padding-top:5px}
+.service-fit-item h3{font-size:19px;letter-spacing:-.045em;font-weight:600;margin:0 0 9px;color:#e8e8e8}
+.service-fit-item p{font-size:11px;line-height:1.85;color:#929292;margin:0;max-width:470px}
+.service-next-section{padding-top:40px;padding-bottom:70px}
+.service-next-links{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1px solid #333;margin-top:30px}
+.service-next-links a{display:flex;justify-content:space-between;gap:12px;padding:20px 0;border-bottom:1px solid #333;font:9px "DM Mono",monospace;letter-spacing:.08em;color:#c5c5c5}
+.service-next-links a:hover{color:#fff}
+.service-next-links b{font-size:14px;font-weight:400}
+.sv-detail-copy .sv-package-link{margin-top:12px;color:#c5c5c5}
+@media(max-width:760px){.pricing-service-row{grid-template-columns:1fr;gap:18px;padding:40px 0 34px;min-height:0}.pricing-service-row .pricing-service-copy,.pricing-service-row .pricing-service-visual,.pricing-service-row:nth-child(odd) .pricing-service-copy,.pricing-service-row:nth-child(odd) .pricing-service-visual{grid-column:1;grid-row:auto}.pricing-service-copy{max-width:100%}.pricing-service-number{margin-bottom:16px}.pricing-service-copy h3{font-size:clamp(34px,9vw,52px);margin-bottom:16px}.pricing-service-copy p{font-size:11px;margin-bottom:20px}.pricing-service-visual{margin-top:4px}.pricing-service-visual img{max-height:270px}.pricing-detail-hero{min-height:640px}.service-value-intro-grid{grid-template-columns:1fr;gap:24px;padding-top:38px}.service-value-intro-grid h2{font-size:clamp(42px,10vw,62px);margin-bottom:18px}.service-detail-image{max-height:245px}.service-fit-grid{grid-template-columns:1fr}.service-next-links{grid-template-columns:1fr}}
+@media(max-width:480px){.pricing-service-visual img{max-height:225px}.pricing-service-link{font-size:8px;padding:12px 15px}.service-fit-item{grid-template-columns:29px 1fr;gap:12px}.service-fit-item h3{font-size:17px}.service-value-intro-grid .lead{font-size:15px}}
+
+/* Faster package discovery: compact subpage top section and direct category jumps. */
+.package-jump-links{display:flex;flex-wrap:wrap;gap:9px;margin:-4px 0 28px}
+.package-jump-links a{display:inline-flex;align-items:center;gap:12px;padding:11px 15px;border:1px solid #3b3b3b;border-radius:999px;background:#111;color:#ddd;font:8px "DM Mono",monospace;letter-spacing:.07em;transition:background .2s,border-color .2s}
+.package-jump-links a:hover{background:#1b1b1b;border-color:#888}
+.package-jump-links a b{font-size:12px;font-weight:400}
+.service-packages-section .price-category{scroll-margin-top:95px}
+@media(max-width:760px){.pricing-detail-hero{min-height:500px}.pricing-detail-hero .page-hero-main{padding:48px 0 36px}.pricing-detail-hero .hero-support{margin-top:26px}.service-packages-section{padding-top:30px}.service-packages-section .stages-intro{padding:28px 0 22px}.package-jump-links{margin-bottom:22px}}
+
+
+/* Final pricing CTA pass. */
+.pricing-service-link,.package-jump-links a,.service-next-links a{
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease;
+}
+.pricing-service-link:hover,.package-jump-links a:hover,.service-next-links a:hover{
+  transform:translateY(-2px);border-color:#f1f1f1;color:#fff;box-shadow:0 7px 20px rgba(255,255,255,.06)
+}
+.service-next-links a{border:1px solid #4a4a4a;border-radius:999px;padding:14px 17px;margin:6px 0;background:rgba(255,255,255,.025)}
+.service-next-links a:hover{background:#f1f1f1;color:#080808;border-color:#f1f1f1}

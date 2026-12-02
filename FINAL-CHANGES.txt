@@ -1,0 +1,23 @@
+DIGITORA AG — FINAL SOURCE FINISHING
+Updated: 1 December 2026
+
+- Repaired Design Feather live iframe scrolling by overriding inherited pointer-events:none and enabling native touch scrolling.
+- Removed the duplicate iframe lazy-loader from pages.js; script.js now handles all data-src iframes once.
+- Improved primary CTA contrast, pill treatments, hover/active transitions and keyboard focus states.
+- Improved CTA treatments on Services, Pricing, Projects and contact flows without replacing the site design system.
+- Removed generic scroll prompt copy from Home and Services.
+- Added 1200x630 social preview asset and Open Graph/Twitter image tags to all public pages.
+- Added the Organization business-enquiry contact point to homepage JSON-LD; did not publish an unconfirmed address.
+- Corrected Brand Identity and CGI service image mapping.
+- Updated sitemap lastmod values to 2026-12-01.
+- Added DEPLOYMENT-SEO-CHECKLIST.md for Search Console, redirects, URL status and final hosting checks.
+
+See DEPLOYMENT-SEO-CHECKLIST.md. SEO work improves the foundation but cannot guarantee ranking.
+
+Final finishing pass (2026-12-01):
+- Fixed Design Feather preview iframe interaction (pointer events and touch scrolling); consolidated lazy-loading to one loader.
+- Improved visual hierarchy, hover/active/focus states for calls to action and buttons across core, service, pricing and contact areas.
+- Removed decorative hero scroll prompts and page/slide counters; kept meaningful process numbering.
+- Added consistent 1200x630 social share image metadata and corrected mismatched service-page preview images.
+- Rechecked page metadata, canonicals, headings, JSON-LD, local assets, internal anchors, sitemap and CSS syntax.
+- Added deployment SEO checklist for the domain owner. Search Console/DNS actions remain owner-side and ranking is not guaranteed.
